@@ -1,0 +1,10 @@
+$TTL 86400
+@   IN  SOA cliente.empresa.local. admin.empresa.local. (
+        2026030303
+        3600
+        1800
+        604800
+        86400 )
+
+    IN  NS  cliente.empresa.local.
+3   IN  PTR servidor.empresa.local.

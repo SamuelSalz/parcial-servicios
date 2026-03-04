@@ -1,0 +1,11 @@
+zone "empresa.local" {
+    type slave;
+    masters { 192.168.50.2; };
+    file "/var/lib/bind/db.empresa.local";
+};
+
+zone "50.168.192.in-addr.arpa" {
+    type slave;
+    masters { 192.168.50.2; };
+    file "/var/lib/bind/db.192";
+};
